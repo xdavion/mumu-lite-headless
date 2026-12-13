@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+publish-out/
+release-assets/
+
+# IDE & Editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Secrets & Certificates
+*.pfx
+*.p12
+*.snk
+*.jks
+*.keystore
+.env
+local.properties
+
+# Local runtime files
+*.log
+*.bak
