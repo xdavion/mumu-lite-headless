@@ -14,7 +14,7 @@ Controller desktop Windows ringan (C# / WPF .NET 10) untuk menjalankan **MuMu Pl
   - **Buat Instance Lite (`+ Buat Instance Lite`)**: Membuat VM baru dengan mode `mini-disk` (`MuMuManager create -m`) + preset Ultra-Lite.
   - **Matikan Animasi Android (0x)** via ADB agar UI Android terasa instan.
 - **Aplikasi & Google Apps**: Shortcut buka Google Play Store, Pengaturan Android, daftar app terpasang + pencarian, navigasi cepat, dan install `.apk` / `.apks` / `.xapk` (termasuk drag & drop).
-- **In-App Auto-Update**: Pengecekan otomatis saat startup & tombol manual **Cek Pembaruan** dari GitHub Releases (`deathhc/mumu-lite-headless`) dengan fallback `update.json`.
+- **In-App Auto-Update**: Pengecekan otomatis saat startup & tombol manual **Cek Pembaruan** dari GitHub Releases (`xdavion/mumu-lite-headless`) dengan fallback `update.json`.
 
 ## Build Lokal
 

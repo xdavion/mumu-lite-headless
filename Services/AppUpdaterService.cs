@@ -11,7 +11,7 @@ namespace MuMuLiteHeadless.Services;
 
 public sealed class AppUpdaterService
 {
-    public const string DefaultOwner = "deathhc";
+    public const string DefaultOwner = "xdavion";
     public const string DefaultRepo = "mumu-lite-headless";
 
     private readonly string _owner;
