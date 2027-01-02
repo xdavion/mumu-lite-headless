@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.0",
-  "windowsUrl": "https://github.com/xdavion/mumu-lite-headless/releases/latest/download/MuMuLiteHeadless-v1.0.0-win-x64.exe",
+  "versionName": "1.0.1",
+  "windowsUrl": "https://github.com/xdavion/mumu-lite-headless/releases/latest/download/MuMuLiteHeadless-v1.0.1-win-x64.exe",
   "sha256": "",
-  "changelog": "Rilis awal v1.0.0: Controller Headless untuk MuMu Player 12, preset optimasi laptop jadul, pembersih bloatware Chromium, auto-download viewer scrcpy, manajemen APK/Google Apps, dan Auto-Update dari GitHub Releases."
+  "changelog": "Pembaruan v1.0.1:\n- Menambahkan lisensi resmi MIT License.\n- Menambahkan footer kredit pengembang (xdavion) dengan avatar mini dan tautan cepat ke profil GitHub."
 }

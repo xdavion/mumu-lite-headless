@@ -28,7 +28,9 @@ public partial class MainWindow : Window
     {
         InitializeComponent();
         InstancesListBox.ItemsSource = _instances;
-        AppVersionText.Text = $"v{AppUpdaterService.GetCurrentVersion()}";
+        var ver = AppUpdaterService.GetCurrentVersion();
+        AppVersionText.Text = $"v{ver}";
+        FooterLicenseVersionText.Text = $"MIT License • v{ver}";
         Loaded += MainWindow_Loaded;
     }
 
@@ -808,5 +810,17 @@ public partial class MainWindow : Window
         }
         if (combo.Items.Count > 0)
             combo.SelectedIndex = 0;
+    }
+
+    private void OpenDeveloperGitHub_Click(object sender, RoutedEventArgs e)
+    {
+        try
+        {
+            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo("https://github.com/xdavion")
+            {
+                UseShellExecute = true
+            });
+        }
+        catch { }
     }
 }
